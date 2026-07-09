@@ -1,5 +1,5 @@
-const { iniciarBot } = require("./bot");
-
-console.log("Iniciando o sistema...");
+const { iniciarBot, dizerOla } = require("./bot");
 
 iniciarBot();
+
+dizerOla();

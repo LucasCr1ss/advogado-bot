@@ -1,7 +1,12 @@
 function iniciarBot() {
-    console.log("Inicializando o chatbot...");
+    console.log("Chatbot inicializado!");
+}
+
+function dizerOla() {
+    console.log("Olá, seja bem-vindo! 👋");
 }
 
 module.exports = {
-    iniciarBot
+    iniciarBot,
+    dizerOla
 };
